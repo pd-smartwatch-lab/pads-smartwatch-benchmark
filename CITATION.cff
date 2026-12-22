@@ -1,0 +1,13 @@
+cff-version: 1.2.0
+message: "If you use this code, please cite it as below."
+title: "Deep learning versus handcrafted features for smartwatch detection of Parkinson's disease: code and predictions"
+authors:
+  - family-names: Kalathoti
+    given-names: Ramesh Babu
+    affiliation: "School of Computer Science and Engineering (SCOPE), VIT-AP University"
+  - family-names: Mohanty
+    given-names: Sachi Nandan
+    affiliation: "School of Computer Science and Engineering (SCOPE), VIT-AP University"
+license: MIT
+version: 1.0.0
+repository-code: "https://github.com/sandeepvunnam81-debug/pads-smartwatch-benchmark"
