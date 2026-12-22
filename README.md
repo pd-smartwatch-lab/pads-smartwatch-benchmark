@@ -54,7 +54,7 @@ Finished folds are skipped when a stage is run again, so long runs can be resume
 
 ## Citation
 
-If you use this code, please cite the paper above and the PADS dataset (Varghese et al., npj Parkinson's Disease 10, 9 (2024); PhysioNet, doi:10.13026/m0w9-zx22). A machine-readable citation is in `CITATION.cff`.
+If you use this code, please cite the paper above and the PADS dataset (Varghese et al., npj Parkinson's Disease 10, 9 (2024); PhysioNet, doi:10.13026/m0w9-zx22). A machine-readable citation is in `CITATION.cff`. The archived release is on Zenodo: https://doi.org/10.5281/zenodo.25535758 (all versions; v1.0.0 is 10.5281/zenodo.25535759).
 
 ## Licence
 
